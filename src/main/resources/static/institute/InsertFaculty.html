@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insert Faculty Data</title>
+    <link rel="stylesheet" href="insertFaculty.css">
+</head>
+<body>
+    <div class="form-container">
+        <form id="facultyForm" class="form">
+            <h2>Insert Faculty Data</h2>
+            <!-- Faculty Details -->
+            <div class="form-group">
+                <label for="instituteName">Institute Name</label>
+                <input type="text" id="instituteName" placeholder="Enter Institute Name" required>
+            </div>
+            <div class="form-group">
+                <label for="facultyName">Faculty Name</label>
+                <input type="text" id="facultyName" placeholder="Enter Faculty Name" required>
+            </div>
+            <div class="form-group">
+                <label for="facultyQualification">Faculty Qualification</label>
+                <input type="text" id="facultyQualification" placeholder="Enter Faculty Qualification" required>
+            </div>
+            <div class="form-group">
+                <label for="facultyContact">Faculty Contact</label>
+                <input type="text" id="facultyContact" placeholder="Enter Faculty Contact" required>
+            </div>
+            <!-- Insert Button -->
+            <div class="form-actions">
+                <button type="button" class="button" id="backToButtonsFromInsertFaculty">Back</button>
+                <button type="submit" class="button">Insert Faculty Data</button>
+            </div>
+        </form>
+    </div>
+    <div id="notification" class="notification"></div>
+    <script src="insertFaculty.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Requests</title>
+    <link rel="stylesheet" href="viewRequests.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>View Requests</h2>
+        <div class="form-group">
+            <label for="instituteName">Institute Name</label>
+            <input type="text" id="instituteName" placeholder="Enter Institute Name" required>
+        </div>
+        <div class="form-actions">
+            <button class="button" id="backToButtonsFromViewRequests">Back</button>
+            <button class="button" id="viewRequestsButton">View Requests</button>
+        </div>
+        <div id="requestsContainer" class="requests-container"></div>
+        <div id="notification" class="notification"></div>
+    </div>
+
+    <script src="viewRequests.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Profile</title>
+    <link rel="stylesheet" href="/updateProfile.css">
+</head>
+<body>
+    <div class="form-container">
+        <form id="updateProfileForm" class="form">
+            <h2>Update Profile</h2>
+            <!-- Basic Details -->
+            <div class="form-group">
+                <label for="studentId">Student ID</label>
+                <input type="text" id="studentId" placeholder="Student ID" required>
+            </div>
+            <div class="form-group">
+                <label for="updateName">Name</label>
+                <input type="text" id="updateName" placeholder="Name" required>
+            </div>
+            <div class="form-group">
+                <label for="updateQualification">Qualification</label>
+                <input type="text" id="updateQualification" placeholder="Qualification" required>
+            </div>
+            <div class="form-group">
+                <label for="updateContactNumber">Contact Number</label>
+                <input type="text" id="updateContactNumber" placeholder="Contact Number" required>
+            </div>
+            <div class="form-group">
+                <label for="updateAddress">Address</label>
+                <input type="text" id="updateAddress" placeholder="Address" required>
+            </div>
+            <div class="form-group">
+                <label for="updateEmailId">Email ID</label>
+                <input type="email" id="updateEmailId" placeholder="Email ID" required>
+            </div>
+            <!-- Save Button -->
+            <div class="form-actions">
+                <button type="button" class="button" id="backToButtonsFromUpdateProfile">Back</button>
+                <button type="submit" class="button">Update</button>
+            </div>
+        </form>
+    </div>
+		<div id="notification" class="notification"></div>
+    <script src="updateProfile.js"></script>
+</body>
+</html>

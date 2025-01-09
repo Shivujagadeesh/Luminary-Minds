@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Institute Dashboard</title>
+    <link rel="stylesheet" href="instituteDashboard.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>Welcome to Institute Dashboard</h1>
+            <button id="logoutButton" onclick="window.location.href='index.html'">Logout</button>
+        </div>
+    </header>
+    <section class="dashboard">
+        <div class="container">
+            <div class="nav-boxes">
+                <div class="nav-box" onclick="window.location.href='viewRequests.html'">
+                    <h2>View Requests</h2>
+                </div>
+                <div class="nav-box" onclick="window.location.href='viewFeedback.html'">
+                    <h2>View Feedback</h2>
+                </div>
+                <div class="nav-box" onclick="window.location.href='updateProfile.html'">
+                    <h2>Update Profile</h2>
+                </div>
+                <div class="nav-box" onclick="window.location.href='InsertFaculty.html'">
+                    <h2>Insert Faculty</h2>
+                </div>
+                <div class="nav-box" onclick="window.location.href='resetPasswordInstitute.html'">
+                    <h2>Reset Password</h2>
+                </div>
+               
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Luminary Minds University. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script>
+        document.getElementById('logoutButton').addEventListener('click', function () {
+            window.location.href = '/index.html';
+        });
+    </script>
+</body>
+</html>

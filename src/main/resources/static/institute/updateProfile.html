@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Institute Profile</title>
+    <link rel="stylesheet" href="updateInstitute.css">
+</head>
+<body>
+    <div class="form-container">
+        <form id="updateInstituteProfileForm" class="form">
+            <h2>Update Institute Profile</h2>
+            <!-- Basic Details -->
+            <div class="form-group">
+                <label for="instituteName">Institute Name</label>
+                <input type="text" id="instituteName" placeholder="Enter Institute Name" required>
+            </div>
+            <div class="form-group">
+                <label for="affiliationDate">Affiliation Date</label>
+                <input type="date" id="affiliationDate" placeholder="Enter Affiliation Date" required>
+            </div>
+            <div class="form-group">
+                <label for="address">Address</label>
+                <input type="text" id="address" placeholder="Enter Institute Address" required>
+            </div>
+            <div class="form-group">
+                <label for="numberOfSeats">Number of Seats</label>
+                <input type="number" id="numberOfSeats" placeholder="Enter Number of Seats" required>
+            </div>
+            <div class="form-group">
+                <label for="numberOfCourses">Number of Courses</label>
+                <input type="number" id="numberOfCourses" placeholder="Enter Number of Courses" required>
+            </div>
+            <!-- Save Button -->
+            <div class="form-actions">
+                <button type="button" class="button" id="backToButtonsFromUpdateInstituteProfile">Back</button>
+                <button type="submit" class="button">Update</button>
+            </div>
+        </form>
+    </div>
+    <div id="notification" class="notification"></div>
+    <script src="updateInstitute.js"></script>
+</body>
+</html>

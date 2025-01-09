@@ -1,0 +1,95 @@
+/* Importing Nunito font */
+@import url("https://fonts.googleapis.com/css?family=Nunito:400,600,700");
+
+/* Global Styles */
+body {
+    font-family: "Nunito", sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url('https://images.pexels.com/photos/4144179/pexels-photo-4144179.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2') no-repeat fixed;
+    background-size: Cover;
+    color: #333;
+    padding-top: 80px; /* Added padding to push the background below the header */
+}
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
+
+/* Header */
+.header {
+    background-color: rgba(90, 62, 54, 0.8);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    border-radius: 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.header h1 {
+    margin: 0;
+}
+#logoutButton {
+    position: absolute;
+    top: 20px;
+    right: 80px;
+    background: #5a3e36;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#logoutButton:hover {
+    background: #3e2b26;
+}
+
+/* Section */
+.dashboard {
+    padding: 50px 0; /* Adjusted to ensure content starts below the nav bar */
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+.nav-boxes {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 300px;
+}
+.nav-box {
+    background: rgba(255, 255, 255, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+    padding: 20px;
+    cursor: pointer;
+}
+.nav-box:hover {
+    transform: scale(1.05);
+}
+.nav-box h2 {
+    font-size: 1.5rem;
+    margin: 15px 0 10px;
+    color: #5a3e36;
+}
+
+/* Footer */
+.footer {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.footer p {
+    margin: 0;
+}

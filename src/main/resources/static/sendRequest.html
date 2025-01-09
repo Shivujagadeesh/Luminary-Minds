@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Send Request</title>
+    <link rel="stylesheet" href="sendRequest.css">
+</head>
+<body>
+    <div class="form-container">
+        <form id="sendRequestForm" class="form">
+            <h2>Send Request</h2>
+            <div class="form-group">
+                <label for="studentName">Student Name</label>
+                <input type="text" id="studentName" placeholder="Enter Student Name" required>
+            </div>
+            <div class="form-group">
+                <label for="instituteName">Institute Name</label>
+                <input type="text" id="instituteName" placeholder="Enter Institute Name" required>
+            </div>
+            <div class="form-group">
+                <label for="requestMessage">Request Message</label>
+                <textarea id="requestMessage" placeholder="Enter Request Message" required></textarea>
+            </div>
+            <div class="form-actions">
+                <button type="button" class="button" id="backToButtonsFromSendRequest">Back</button>
+                <button type="submit" class="button">Send Request</button>
+            </div>
+        </form>
+        <div id="notification" class="notification"></div>
+    </div>
+    <script src="sendRequest.js"></script>
+</body>
+</html>

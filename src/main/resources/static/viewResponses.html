@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Responses</title>
+    <link rel="stylesheet" href="viewResponses.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>View Responses</h2>
+        <div class="form-group">
+            <label for="studentName">Student Name</label>
+            <input type="text" id="studentName" placeholder="Enter Student Name" required>
+        </div>
+        <div class="form-actions">
+            <button class="button" id="backToButtonsFromViewResponses">Back</button>
+            <button id="showViewResponsesButton" class="button">View Responses</button>
+        </div>
+        <div id="responsesList">
+            <table id="responsesTable" style="display: none;">
+                <thead>
+                    <tr>
+                        <th>Student Name</th>
+                        <th>Institute Name</th>
+                        <th>Response Message</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+        <div id="notification" class="notification"></div>
+    </div>
+
+    <script src="viewResponse.js"></script>
+</body>
+</html>
