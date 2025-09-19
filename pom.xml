@@ -27,10 +27,10 @@
 		</dependency>
 		<!-- Spring Security Dependency - Remove this dependency if you don't need 
 			security -->
-		<dependency>
+		<!-- <dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-security</artifactId>
-		</dependency>
+		</dependency> -->
 		<!-- MySQL Connector -->
 		<dependency>
 			<groupId>mysql</groupId>
